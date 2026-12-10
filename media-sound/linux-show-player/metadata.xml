@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE pkgmetadata SYSTEM "https://www.gentoo.org/dtd/metadata.dtd">
+<pkgmetadata>
+	<longdescription>
+		Linux Show Player (LiSP) is a free cue player, primarily intended for
+		sound playback during stage productions such as musical plays and
+		theatre shows.
+	</longdescription>
+	<upstream>
+		<remote-id type="github">FrancescoCeruti/linux-show-player</remote-id>
+	</upstream>
+</pkgmetadata>
